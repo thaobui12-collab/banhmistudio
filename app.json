@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Tiếng Việt Studio",
+    "slug": "banhmistudio",
+    "scheme": "tiengvietstudio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#FFFFFF" },
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true },
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#FF6B35" } }
+  }
+}
